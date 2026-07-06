@@ -2,7 +2,7 @@
 
 ## Meu compromisso com o aprendizado
 
-Meu maior objetivo é aprender a estudar.
+Meu maior objetivo é aprender a <i>estudar</i>.
 
 Durante muito tempo, senti que estudava bastante, mas, na hora de aplicar o conhecimento, travava. Hoje entendo o motivo: eu não aprendia de verdade.
 
@@ -76,25 +76,105 @@ Este é o compromisso que assumo comigo mesmo.
 
 ## Documentação
 
-Registre:
+### objetivo do curso:
 
-* objetivo do curso:  
-* horários disponíveis;
-* regras pessoais;
-* critérios de sucesso;
-* riscos de abandono;
-* estratégia de revisão.
+O principal objetivo deste curso não é apenas aprender Ciência da Computação, mas reaprender a aprender.
+
+Vivemos em uma época em que a tecnologia evolui em um ritmo acelerado. Consumimos conteúdos cada vez mais curtos: vídeos de poucos segundos, notificações constantes, feeds infinitos e informações superficiais. Com isso, estamos perdendo uma habilidade extremamente valiosa: a capacidade de estudar um assunto com profundidade.
+
+Este curso nasce para combater essa tendência.
+
+Meu compromisso é desacelerar o suficiente para compreender como as coisas realmente funcionam, por que funcionam daquela maneira e quais princípios sustentam cada tecnologia. Quero construir uma base sólida, capaz de me permitir aprender qualquer assunto novo de forma independente, crítica e consistente.
+
+No início, esse processo provavelmente será desconfortável. Meu cérebro está acostumado à velocidade, à recompensa imediata e ao consumo passivo de informação. Será necessário reaprender a manter a atenção, desenvolver paciência e aceitar que o verdadeiro aprendizado leva tempo.
+
+Esse desconforto faz parte da construção de uma nova habilidade.
+
+Cada hora dedicada ao estudo profundo será um investimento para formar uma engenheira mais preparada, capaz de resolver problemas complexos e compreender tecnologias muito além das ferramentas do momento.
+<br>
+<br>
+
+### horários disponíveis:
+  * Segunda 18:00 - 19:00
+  * Terça 18:00 - 20:00
+  * Quarta 18:00 - 19:00
+  * Quinta 18:00 - 20:00
+  * Sexta 18:00 - 19:00
+  * Sabado - Programação de projetos pessoais, produção de conteúdo, gravação de vídeos e publicações no LinkedIn.
+<br>
+<br>
+  
+### regras pessoais: <br>
+* Estudar sempre no horário definido, mesmo quando houver cansaço ou falta de motivação. O objetivo principal é construir consistência.
+* Utilizar Inteligência Artificial como ferramenta para acelerar o aprendizado, nunca como substituta do raciocínio.
+* Priorizar o planejamento semanal de estudos entre segunda e sexta-feira, preservando pelo menos um dia de descanso.
+* Reservar pequenos momentos de lazer ao longo do dia para manter um ritmo sustentável. 
+* Nunca copiar respostas prontas. Todo resumo, anotação, código e explicação devem ser produzidos por mim.
+* Explicar cada conceito utilizando minhas próprias palavras.
+* Criar exemplos próprios e explorar diferentes aplicações práticas com o auxílio da IA.
+* Sempre buscar compreender os fundamentos antes de aprender ferramentas ou frameworks.
+<br>
+<br>
+  
+### critérios de sucesso:<br>
+Considerarei que um conteúdo foi realmente aprendido quando eu conseguir:
+
+* Explicar o conceito com clareza, sem consultar materiais.
+* Ensinar outra pessoa utilizando uma linguagem simples.
+* Aplicar o conhecimento em problemas diferentes daqueles apresentados durante o estudo.
+* Desenvolver um pequeno projeto utilizando o conceito estudado.
+* Produzir um conteúdo público (post, vídeo ou artigo) compartilhando o aprendizado.
+
+Se eu consigo ensinar, adaptar e aplicar, então realmente aprendi.
+<br>  
+<br>  
+
+### riscos de abandono: <br>
+  Os maiores obstáculos não serão a dificuldade técnica, mas sim os hábitos.
+
+Os principais riscos são:
+
+* Preguiça para iniciar o estudo.
+* Sono ou cansaço após o trabalho.
+* Buscar entretenimento antes de começar.
+* Consumir conteúdo sem profundidade em vez de estudar.
+
+Minha regra será simples:
+
+Nunca negociar o início.
+
+Mesmo que eu estude apenas quinze minutos em um dia difícil, ainda estarei fortalecendo o hábito e mantendo minha identidade como estudante.
+
+Estratégia de revisão
+
+A aprendizagem acontece durante o estudo, mas a retenção acontece durante a revisão.
+
+Por isso, adotarei a seguinte rotina:
+
+#### Sexta-feira
+* Revisar todos os conteúdos estudados durante a semana.
+* Consolidar resumos.
+* Identificar dúvidas que ainda permanecem.
+* Registrar os principais aprendizados.
+
+#### Sábado
+
+Explicar para meu namorado, durante o caminho para a academia ou após o treino, tudo o que aprendi na semana.
+
+Se eu conseguir ensinar de forma clara, significa que compreendi o assunto.
+
+Caso eu encontre dificuldades para explicar algum conceito, esse será o sinal de que preciso revisá-lo novamente.
 
 ## Checklist
 
-* Criei o repositório.
-* Criei a estrutura de pastas.
-* Escrevi o README.
-* Escrevi meu contrato de estudo.
-* Diferenciei estudo passivo de estudo ativo.
+- [x] Criei o repositório.
+- [x] Criei a estrutura de pastas.
+- [] Escrevi o README.
+- [x] Escrevi meu contrato de estudo.
+- [x] Diferenciei estudo passivo de estudo ativo.
 
 
-
+Parei Aqui 
 
 ## Exercícios Básicos
 
@@ -117,3 +197,15 @@ Registre:
 1. Modele seu estudo como sistema: entradas, processamento, saídas e feedback.
 2. Crie um template para registrar aprendizado técnico.
 3. Defina critérios objetivos para dizer que você domina um conceito.
+
+### Problema Real
+Uma empresa percebe que seus engenheiros fazem muitos cursos, mas continuam cometendo os mesmos erros em produção. O problema não é falta de acesso a conteúdo. O problema é ausência de prática, revisão e registro.
+
+Sua tarefa é propor um sistema interno de aprendizado técnico baseado em evidências.
+
+Estudo de Caso
+Uma tech lead deseja evoluir em IA, Python, PySpark, arquitetura e AWS. Ela possui pouco tempo diário e muitos temas concorrentes. Se estudar tudo de forma desorganizada, terá ansiedade e baixa retenção. Se estruturar um sistema progressivo, cada tema alimentará o próximo.
+
+A solução é criar uma trilha integrada em que todo estudo gere artefato para um projeto único.
+
+Desafio
